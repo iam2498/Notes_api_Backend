@@ -1,4 +1,4 @@
-# Notes API Backend
+# NoteVault API
 
 A RESTful Notes Management Backend built with Node.js, Express.js, and MongoDB. The API provides secure user authentication and complete CRUD operations for managing personal notes.
 
